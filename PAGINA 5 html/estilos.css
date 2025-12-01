@@ -1,0 +1,43 @@
+body {
+    margin: 0%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(126, 162, 254);
+    color: black;
+}
+
+.navbar {
+    background-color: rgb(46, 160, 213);
+    padding: 0.5em 0;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar li {
+    margin: 0 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: azure;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: background-color 0.3s ease;
+    border-radius: 5px;
+}
+
+.navbar a:hover {
+    background-color: rgb(96, 158, 221);
+    color: rgb(5, 74, 222);
+}
+
+.flotante {
+  font-size: medium;
+  color: rgb(106, 4, 65);
+  animation: flotar 2s ease-in-out infinite;
+}
